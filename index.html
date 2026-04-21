@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Restauracja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Restauracja Smak</h1>
+
+    <h2>Menu</h2>
+    <ul id="menu-list">
+        <li>Ładowanie...</li>
+    </ul>
+
+    <hr>
+
+    <h2>Rezerwacja</h2>
+    <form id="reservation-form">
+        <p>Imię i nazwisko: <input type="text" id="name" required></p>
+        <p>Data i czas: <input type="datetime-local" id="date" required></p>
+        <p>Ilość osób: <input type="number" id="guests" min="1" value="2" required></p>
+        <button type="submit">Zarezerwuj</button>
+    </form>
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
